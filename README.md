@@ -6,19 +6,6 @@ I enjoy working close to the metal with **Rust**, **Swift**, and **Odin**, as we
 
 ---
 
-### Selected Projects
-
-| Project | What it is | Stack |
-| :--- | :--- | :--- |
-| [**chedum**](https://github.com/x429d/chedum) | Private, local-first chess analytics studio powered by Stockfish 19 | `Rust` `Rune` `wgpu` `SQLite` |
-| [**komafold**](https://github.com/x429d/komafold) | Offline, GPU-rendered manga & comic reader for macOS, Windows, and Linux | `Rust` `Rune` `wgpu` |
-| [**Mooner**](https://github.com/x429d/Mooner) | Live moon phase widget & Dock icon for macOS — zero network, zero tracking | `Swift` `SwiftUI` `WidgetKit` |
-| [**undergrowth**](https://github.com/x429d/undergrowth) | 2D settlement simulation prototype with NPC schedules & deterministic headless sim | `Odin` `Raylib` |
-| [**hysere**](https://github.com/x429d/hysere) | Browser-based desktop OS environment with draggable windows and apps | `TypeScript` `React` `Zustand` |
-| [**kolema**](https://github.com/x429d/kolema) | Production-ready Laravel 12 & Vue 3 starter with Inertia SSR and Reverb WebSockets | `PHP` `Laravel` `Vue` `Docker` |
-
----
-
 ### Core Stack
 
 **Systems & Native**
